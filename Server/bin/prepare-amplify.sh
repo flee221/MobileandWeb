@@ -15,7 +15,7 @@ mkdir -p "$COMPUTE_DIR" "$STATIC_DIR"
  
 # Copy the Express application
 cp index.js "$COMPUTE_DIR/index.js"
-cp -R public "$COMPUTE_DIR/public"
+cp -R public "$COMPUTE_DIR/../Client"
  
 # Copy static assets
 cp -R public/. "$STATIC_DIR/"

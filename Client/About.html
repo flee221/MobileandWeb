@@ -113,21 +113,14 @@
             let smallText = document.querySelector(".SmallText");
             let newBox = document.createElement("div");
             newBox.classList.add("TextBox");
+            newBox.textContent = variant;
 
             let match = variant.trim().match(/^(\d+)(.*)$/);
             console.log(match);
-
-            //if (match) {
-            //let number = Number(match[1]);
-            //let text = match[2];
-
-            //console.log(number); // 123
-            //console.log(text); // abc
-            //match = false;
-            //} else {
-            newBox.textContent = variant;
-            // }
-
+            if (match[1]) {
+            }
+            if (match[2]) {
+            }
             smallText.appendChild(newBox);
             let variantLink = cssLink + ":" + variant.trim();
             let fontVariantLink = document.createElement("link");
