@@ -106,14 +106,16 @@
 
           let fontVariants = fontData.Variants;
           let splitVariants = [];
+
           splitVariants = fontVariants.trim().split(";");
-          console.log(splitVariants);
+          //console.log(splitVariants);
           for (variant of splitVariants) {
             let smallText = document.querySelector(".SmallText");
             let newBox = document.createElement("div");
             newBox.classList.add("TextBox");
 
-            //let match = variant.match(/^(\d+)(.*)$/);
+            let match = variant.trim().match(/^(\d+)(.*)$/);
+            console.log(match);
 
             //if (match) {
             //let number = Number(match[1]);
