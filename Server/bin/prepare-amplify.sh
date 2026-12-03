@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../server/" && pwd)"
 cd "$PROJECT_ROOT"
 OUTPUT_DIR=".amplify-hosting"
 COMPUTE_DIR="$OUTPUT_DIR/compute/default"
