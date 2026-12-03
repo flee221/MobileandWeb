@@ -15,10 +15,10 @@ mkdir -p "$COMPUTE_DIR" "$STATIC_DIR"
  
 # Copy the Express application
 cp index.js "$COMPUTE_DIR/index.js"
-cp -R Client "$COMPUTE_DIR/../Client"
+cp -R ../Client "$COMPUTE_DIR/../Client"
  
 # Copy static assets
-cp -R Client/. "$STATIC_DIR/"
+cp -R ../Client/. "$STATIC_DIR/"
  
 # Copy application dependencies already installed by npm ci
 cp -R node_modules "$COMPUTE_DIR/node_modules"
