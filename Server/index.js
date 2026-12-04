@@ -80,12 +80,14 @@ app.post("/searchFont", (req, res) => {
   //Search through array from CSV
   let fontSearch = fonts.find((row) => {
     return row[0].toLowerCase() === fontName;
+    //returns row of values matching font name
   });
-
+  //formats data if a value is returned from search
   if (fontSearch) {
     console.log("Font found:", fontSearch);
     // Send a response back to frontend
-    //format for sending to frontend
+    //format for sending to frontend by splitting array
+    //into individual values
     res.json({
       found: true,
       Family: fontSearch[0],
